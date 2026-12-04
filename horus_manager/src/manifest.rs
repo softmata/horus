@@ -1188,7 +1188,7 @@ fn table_header(content: &str, span: &std::ops::Range<usize>) -> Option<String> 
 /// the committed copy stops matching what the structs generate.
 ///
 /// The host is the documentation site's own, because that site is what serves
-/// `public/`. It read `docs.horus-registry.dev` long after horus-docs made
+/// `public/`. It used to point at a retired hostname long after horus-docs made
 /// `docs.horusrobotics.dev` canonical (its commit 2adcb0c pointed the
 /// canonicals, sitemap and robots there), which left the one URL `horus schema`
 /// stamps into every `$schema` field as the only address in this repository
